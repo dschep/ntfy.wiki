@@ -13,3 +13,11 @@
   }
 }
 ```
+
+## Command options
+ * Device: The device name of a device to push to, Optional.
+
+### Example
+```
+ntfy -o device $DEVICE_NAME send test
+```

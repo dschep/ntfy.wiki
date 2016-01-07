@@ -12,9 +12,9 @@
 ```
 
 ## Command options
- * Device: The device iden of a device to push to, Optional.
+ * device_iden: The device iden of a device to push to, Optional.
 
 ### Example
 ```
-ntfy -o device $DEVICE_IDEN send test
+ntfy -o device_iden $DEVICE_IDEN send test
 ```

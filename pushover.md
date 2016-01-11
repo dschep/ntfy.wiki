@@ -1,6 +1,6 @@
 # Pushover Backend
 ## Config keys:
- * api_token
+ * api_token (Optional)
  * user_key
 
 ## Example
@@ -9,7 +9,6 @@
   "backend": "pushover",
   "pushover": {
       "user_key": "slkdafjldsajf",
-      "api_token": "ahgasdgsdg"
   }
 }
 ```

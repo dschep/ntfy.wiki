@@ -15,4 +15,5 @@ Note: v0.2.1 and older supported only a single backend, to support old configura
 The available backends are (click each to read the documentation of it's configuration keys):
  * [pushover](pushover)
  * [pushbullet](pushbullet)
+ * [xmpp](xmpp)
  * [linux](linux)

@@ -7,7 +7,7 @@ dnspython is not in nfty's dependencies. It is necessary to read SRV records to 
  * jid
  * password
  * recipient
- * hostname (Optional, if not from jid, ommiting will require installing dnspython)
+ * hostname (Optional, if not from jid, omitting will require installing dnspython)
  * port (Optional)
  * path_to_certs (Optional)
  * mtype (Optional, 'chat' required for Google Hangouts)
